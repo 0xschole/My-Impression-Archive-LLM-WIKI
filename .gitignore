@@ -1,0 +1,18 @@
+# Claude Code ローカル設定
+.claude/
+
+# Obsidian 個別環境
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# エディタ
+.vscode/
+*.swp
+*~
